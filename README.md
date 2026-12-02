@@ -18,7 +18,7 @@
 <br />
 <br />
 
-> _"Any film I like is basically a documentary about my mental state"_ ☕
+> _"Any film I like is basically a documentary about my mental state"_ 
 
 </div>
 
@@ -39,6 +39,10 @@ Currently, I’m also exploring **cloud computing with AWS**, learning how AI sy
 ### 🌐 Want to know more about me and what I'm building?
 
 [![Visit My Portfolio](https://img.shields.io/badge/👉_huudangg0204.github.io-Explore_Now-7C3AED?style=for-the-badge&logoColor=white)](https://huudangg0204.github.io/)
+
+*...or if you love **Persona 3**, try my interactive game-menu edition:* 🎮
+
+[![Persona 3 Portfolio](https://img.shields.io/badge/▶_PLAY_PORTFOLIO-Persona_3_Edition-00A8E8?style=for-the-badge&logo=vercel&logoColor=white)](https://pesona3-profolio.vercel.app/)
 
 </div>
 
